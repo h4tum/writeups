@@ -1,9 +1,7 @@
-# Writeup: 67-login-system (No Hack No CTF 2026)
-
-- **Event:** [No Hack No CTF 2026](https://nhnc.ic3dt3a.org/) ([CTFTime](https://ctftime.org/event/3180/))
-- **Challenge:** 67-login-system
-- **Category:** pwn
-- **Solved by:** [dopri](https://github.com/DoPri/)
+67-login-system
+===
+- Category: `pwn`
+- Author: `dopri`
 
 A "login system" menu binary. You can register up to four accounts, then show/update/login/delete them. Each account is a heap chunk holding a username buffer and a `FILE*`.
 The challenge ships the binary, and the target loader + libc (glibc 2.43, Arch base image).

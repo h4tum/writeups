@@ -1,10 +1,7 @@
-# Writeup: ppp (SekaiCTF 2026)
-
-- **Event:** [SekaiCTF 2026](https://ctf.sekai.team) ([CTFTime](https://ctftime.org/event/3113/))
-- **Challenge:** ppp
-- **Category:** pwn
-- **Solved by:** [dopri](https://github.com/DoPri/)
-- **Remote:** `ppp.chals.sekai.team:1337`
+ppp
+===
+- Category: `pwn`
+- Author: `dopri`
 
 This was a 0-day challenge. The vulnerability is a real, previously unknown bug in [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) (8k stars on GitHub), a open-source library for communicating with iOS devices over the AFC (Apple File Conduit) protocol.
 The challenge binary (`afc_list`) is a thin, "safe" wrapper around the real library. Ehe exploitable bug lives in libimobiledevice's own `afc_receive_data()` function, not in challenge-specific code.
