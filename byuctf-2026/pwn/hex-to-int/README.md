@@ -1,10 +1,7 @@
-# Writeup: hex-to-int (BYUCTF 2026)
-
-- **Event:** [BYUCTF 2026](https://chals.cyberjousting.com) ([CTFTime](https://ctftime.org/event/3247/))
-- **Challenge:** hex-to-int
-- **Category:** pwn
-- **Solved by:** [dopri](https://github.com/DoPri/)
-- **Remote:** `chals.cyberjousting.com:1365`
+hex-to-int
+===
+- Category: `pwn`
+- Author: `dopri`
 
 The challenge description jokes about a "vibe coded" hex converter that only implements conversions up to `0xff` and offers an "expand table" feature. We receive the `hex_to_int2` binary (not stripped).
 
